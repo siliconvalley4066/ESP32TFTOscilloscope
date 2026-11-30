@@ -108,6 +108,8 @@ void update_frq(int diff) {
       ++p_range;
       newCount = 512;
       new_range = true;
+    } else {
+      newCount = 1023;
     }
   } else if (newCount < 512) {
     if (p_range < 2) {
